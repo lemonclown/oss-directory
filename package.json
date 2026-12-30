@@ -1,1 +1,1 @@
-{ "name": "oss-directory", "private": true, "type": "module", "scripts": { "build": "node src/build-oss.mjs --out dist", "build:deploy": "node src/build-oss.mjs --out dist --deploy", "preview": "npx --yes serve dist" } }
+{ "name": "oss-directory", "private": true, "type": "module", "scripts": { "prebuild": "node scripts/merge-data.mjs", "prebuild:deploy": "node scripts/merge-data.mjs", "build": "node src/build-oss.mjs --out dist", "build:deploy": "node src/build-oss.mjs --out dist --deploy", "preview": "npx --yes serve dist" } }

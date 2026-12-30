@@ -3,3 +3,6 @@ node_modules/
 .cache/
 .env
 .DS_Store
+data/tools.final.json
+data/build-report.json
+data/forbidden-check.json
