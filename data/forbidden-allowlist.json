@@ -1,0 +1,1 @@
+{"_note":"WOO-22: {file,phrase} exceptions for the forbidden-phrase check. Keep empty unless a hit is a verified false positive.","allow":[]}

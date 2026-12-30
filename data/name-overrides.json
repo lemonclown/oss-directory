@@ -1,0 +1,5 @@
+{
+ "_note": "Display name overrides (used in <title>, headings). Builds also auto-prettify any name that equals its slug.",
+ "foundation-sunshine": "Foundation Sunshine",
+ "setup-ipsec-vpn": "Setup IPsec VPN"
+}

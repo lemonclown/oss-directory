@@ -1,0 +1,98 @@
+{
+ "project-management": {
+  "en": "Project Management",
+  "ko": "프로젝트 관리",
+  "added": "WOO-9"
+ },
+ "collaboration": {
+  "en": "Collaboration & Chat",
+  "ko": "협업·채팅",
+  "added": "WOO-9"
+ },
+ "crm": {
+  "en": "CRM & Sales",
+  "ko": "CRM·영업",
+  "added": "WOO-9"
+ },
+ "analytics": {
+  "en": "Analytics & Monitoring",
+  "ko": "분석·모니터링",
+  "added": "WOO-9"
+ },
+ "docs-notes": {
+  "en": "Docs & Notes",
+  "ko": "문서·노트",
+  "added": "WOO-9"
+ },
+ "design": {
+  "en": "Design & Diagrams",
+  "ko": "디자인·다이어그램",
+  "added": "WOO-9"
+ },
+ "dev-tools": {
+  "en": "Developer Tools",
+  "ko": "개발자 도구",
+  "added": "WOO-9"
+ },
+ "auth-security": {
+  "en": "Auth & Security",
+  "ko": "인증·보안",
+  "added": "WOO-9"
+ },
+ "email-marketing": {
+  "en": "Email & Marketing",
+  "ko": "이메일·마케팅",
+  "added": "WOO-9"
+ },
+ "helpdesk": {
+  "en": "Helpdesk & Support",
+  "ko": "헬프데스크·지원",
+  "added": "WOO-9"
+ },
+ "automation": {
+  "en": "Automation",
+  "ko": "자동화",
+  "added": "WOO-9"
+ },
+ "database-bi": {
+  "en": "Database & BI",
+  "ko": "데이터베이스·BI",
+  "added": "WOO-9"
+ },
+ "media": {
+  "en": "Media",
+  "ko": "미디어",
+  "scope": "사진, 음악, 영상, 전자책·리더",
+  "added": "WOO-16"
+ },
+ "ai-llm": {
+  "en": "AI & LLM",
+  "ko": "AI·LLM",
+  "scope": "로컬 LLM, AI 앱, 에이전트",
+  "added": "WOO-16"
+ },
+ "dashboards-homelab": {
+  "en": "Dashboards & Homelab",
+  "ko": "대시보드·홈랩",
+  "scope": "시작 페이지, 홈서버 OS, 앱 플랫폼",
+  "added": "WOO-16"
+ },
+ "personal-tracking": {
+  "en": "Personal Tracking",
+  "ko": "개인 기록",
+  "scope": "위치, 건강, 재무 등 개인 기록",
+  "added": "WOO-16"
+ },
+ "networking-vpn": {
+  "en": "Networking & VPN",
+  "ko": "네트워크·VPN",
+  "scope": "VPN, 터널, 원격 접속",
+  "added": "WOO-16"
+ },
+ "bookmarks-reading": {
+  "en": "Bookmarks & Reading",
+  "ko": "북마크·읽기",
+  "scope": "북마크, 나중에 읽기",
+  "added": "WOO-16"
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "siteName": "Open Source Alternatives",
+  "tagline": "Self-hostable open source alternatives to popular SaaS, with license, activity and self-hosting details.",
+  "dataFile": "data/tools.final.json",
+  "staleYears": 2,
+  "minDescriptionChars": 250,
+  "minAlternativesPerPage": 2,
+  "maxComparePages": 150,
+  "submitMailto": "",
+  "analytics": { "provider": "none", "cloudflareToken": "", "plausibleDomain": "" }
+}
