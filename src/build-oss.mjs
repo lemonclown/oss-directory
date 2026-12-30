@@ -16,7 +16,7 @@ const today = arg("--today", new Date().toISOString().slice(0, 10));
 // Local preview (no --deploy) falls back to http://localhost:8080. Expected deploy address: https://<cloudflare-pages-project>.pages.dev
 const deploy = process.argv.includes("--deploy") || process.env.DEPLOY === "1";
 cfg.submitMailto = process.env.SUBMIT_MAILTO || ""; // WOO-22: env only (no value in config)
-if (deploy && !cfg.submitMailto) { console.error("BUILD FAILED (deploy mode): SUBMIT_MAILTO env var is not set (contact address for /submit/)."); process.exit(1); }
+// Deploy without SUBMIT_MAILTO: /submit/ shows "coming soon" instead of a contact link.
 if (deploy && !process.env.SITE_URL) { console.error("BUILD FAILED (deploy mode): SITE_URL env var is not set. Set SITE_URL=https://<project>.pages.dev (Cloudflare Pages project name = address)."); process.exit(1); }
 const baseUrl = process.env.SITE_URL || "http://localhost:8080"; cfg.baseUrl = baseUrl;
 if (deploy && (!/^https:\/\//.test(baseUrl) || /example\.(com|org|net)|localhost/i.test(baseUrl) || /example\.(com|org|net)/i.test(cfg.submitMailto || ""))) { console.error(`BUILD FAILED (deploy mode): placeholder/invalid baseUrl (${baseUrl}) or submitMailto (${cfg.submitMailto}). Use https:// SITE_URL and set SUBMIT_MAILTO.`); process.exit(1); }
@@ -174,7 +174,7 @@ for (const [slug, [a, b]] of top) {
 ${r("Summary", (t) => esc(t.summary))}${r("License", (t) => esc(t.display.licenseLine) + (t.display.subdirNote ? `<br><span class="mut">${subNote(t)}</span>` : ""))}${r("Stars", (t) => num(t.github.stars))}${r("Last push", (t) => esc(t.github.lastCommitAt))}${r("Last release", (t) => esc(t.github.lastReleaseAt || "-"))}${r("Language", (t) => esc(t.github.language || "-"))}${r("Setup files", (t) => fact(t) || "-")}${r("Methods", (t) => esc((t.selfHost.methods || []).join(", ") || "-"))}</table>` });
 }
 
-page("/submit/", { title: "Submit or sponsor a listing", description: "Request a correction, a new listing, or a sponsored slot.", body: `<h1>Submit or sponsor a listing</h1><p>Sponsored listings are labelled and never change license or activity data.</p>${cfg.submitMailto ? `<p><a class="btn" href="mailto:${esc(cfg.submitMailto)}">Contact us</a></p>` : ""}` });
+page("/submit/", { title: "Submit or sponsor a listing", description: "Request a correction, a new listing, or a sponsored slot.", body: `<h1>Submit or sponsor a listing</h1><p>Sponsored listings are labelled and never change license or activity data.</p>${cfg.submitMailto ? `<p><a class="btn" href="mailto:${esc(cfg.submitMailto)}">Contact us</a></p>` : `<p>Submissions are coming soon.</p>`}` });
 write("404.html", `<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>404</title><link rel="stylesheet" href="/style.css"><main class="wrap"><h1>404</h1><p><a href="/">Home</a></p></main>`);
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...new Set(pages)].map((p) => `<url><loc>${base + p}</loc></url>`).join("\n")}\n</urlset>\n`);
 write("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`);
